@@ -1,5 +1,5 @@
 ---
-pagetitle: "LINCE — Laboratório de Inteligência, Controle e Eletrônica · UFPA Tucuruí"
+pagetitle: "Laboratório de Inteligência, Controle e Eletrônica · UFPA Tucuruí"
 description: "Laboratório de Inteligência, Controle e Eletrônica da Faculdade de Engenharia Elétrica, UFPA, Campus de Tucuruí."
 image: imagens/avatar.png
 page-layout: full

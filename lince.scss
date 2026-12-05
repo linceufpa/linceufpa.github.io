@@ -1,0 +1,148 @@
+/*-- scss:defaults --*/
+// Tema do LINCE — paleta tirada do logo (lince em circuito sobre azul-petróleo).
+
+$lince-noite:   #0B2A30;   // fundo escuro (hero, navbar, rodapé)
+$lince-petroleo:#13606A;   // cor principal
+$lince-agua:    #2A9BA3;   // realce frio
+$lince-ambar:   #F2A33A;   // destaque quente (olhos do lince)
+$lince-papel:   #F6F8F7;   // fundo das páginas
+$lince-tinta:   #14262A;   // texto
+
+$primary:   $lince-petroleo;
+$body-bg:   $lince-papel;
+$body-color:$lince-tinta;
+$link-color:$lince-petroleo;
+
+$navbar-bg: $lince-noite;
+$navbar-fg: #E6F1F1;
+$navbar-hl: $lince-ambar;
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+$headings-font-weight: 600;
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+.navbar { border-bottom: 2px solid rgba($lince-ambar, .55); }
+.navbar-brand .navbar-title { font-family: $headings-font-family; font-weight: 700; letter-spacing: .08em; }
+.navbar-logo { border-radius: 50%; max-height: 34px; }
+
+// Título padrão das páginas internas
+#title-block-header { margin-bottom: 1.5rem; }
+#title-block-header .title { font-size: 2.2rem; }
+#title-block-header .subtitle { color: rgba($lince-tinta, .7); font-size: 1.05rem; font-weight: 400; }
+
+// ---------- Hero (página inicial) ----------
+.lince-hero {
+  position: relative;
+  margin: -2rem calc(50% - 50vw) 3rem;
+  padding: 5rem max(1.5rem, calc(50vw - 560px)) 4.5rem;
+  color: #E9F3F3;
+  background:
+    radial-gradient(circle at 85% 20%, rgba($lince-agua, .45), transparent 55%),
+    linear-gradient(160deg, $lince-noite 0%, darken($lince-petroleo, 8%) 100%);
+  overflow: hidden;
+}
+// trilhas de circuito ao fundo
+.lince-hero::before {
+  content: ""; position: absolute; inset: 0; opacity: .13; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.6) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.6) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 60%);
+}
+.lince-hero-grade {
+  position: relative; display: grid; gap: 3rem; align-items: center;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+}
+.lince-hero img {
+  width: 100%; max-width: 300px; justify-self: center; border-radius: 50%;
+  box-shadow: 0 0 0 6px rgba($lince-ambar, .35), 0 20px 50px rgba(0,0,0,.35);
+}
+.lince-sigla {
+  display: inline-block; font-family: $headings-font-family; font-size: .85rem;
+  letter-spacing: .25em; text-transform: uppercase; color: $lince-ambar; margin-bottom: .8rem;
+}
+.lince-hero h1 {
+  color: #fff; font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.1; margin: 0 0 1.1rem;
+  border: none;
+}
+.lince-hero h1 .lince-l { color: $lince-ambar; }
+.lince-hero p { font-size: 1.1rem; color: rgba(#E9F3F3, .85); max-width: 38rem; }
+.lince-acoes { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; }
+.lince-btn {
+  display: inline-block; padding: .65rem 1.3rem; border-radius: 999px; font-weight: 600;
+  text-decoration: none; border: 1.5px solid rgba(255,255,255,.45); color: #fff;
+  transition: all .15s ease;
+  &:hover { border-color: $lince-ambar; color: $lince-ambar; }
+}
+.lince-btn-primario {
+  background: $lince-ambar; border-color: $lince-ambar; color: $lince-noite;
+  &:hover { background: lighten($lince-ambar, 8%); color: $lince-noite; }
+}
+
+// ---------- Seções ----------
+.lince-secao { margin: 0 0 3.5rem; }
+.lince-secao > h2 {
+  font-size: 1.6rem; border: none; margin-bottom: 1.4rem; display: flex; align-items: center; gap: .7rem;
+}
+.lince-secao > h2::before {
+  content: ""; width: 12px; height: 12px; border-radius: 50%;
+  border: 3px solid $lince-ambar; flex: none;
+}
+
+// Três pilares: Inteligência, Controle, Eletrônica
+.lince-pilares { display: grid; gap: 1.2rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.lince-pilar {
+  background: #fff; border-radius: 14px; padding: 1.6rem 1.5rem;
+  border: 1px solid rgba($lince-petroleo, .14); border-top: 4px solid $lince-agua;
+}
+.lince-pilar h3 { font-size: 1.2rem; margin: 0 0 .5rem; }
+.lince-pilar h3 span { color: $lince-ambar; }
+.lince-pilar p { margin: 0; color: rgba($lince-tinta, .78); font-size: .97rem; }
+
+// Cartões (projetos, equipamentos)
+.lince-cartoes { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.lince-cartao {
+  display: flex; flex-direction: column; gap: .45rem;
+  background: #fff; border-radius: 14px; padding: 1.4rem 1.4rem 1.2rem;
+  border: 1px solid rgba($lince-petroleo, .14); text-decoration: none; color: inherit;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+a.lince-cartao:hover {
+  transform: translateY(-3px); border-color: $lince-agua; color: inherit;
+  box-shadow: 0 12px 28px rgba($lince-noite, .12);
+}
+.lince-rotulo {
+  font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: $lince-agua;
+}
+.lince-cartao-nome { font-family: $headings-font-family; font-weight: 600; font-size: 1.2rem; color: $lince-tinta; }
+.lince-cartao-desc { font-size: .95rem; color: rgba($lince-tinta, .75); flex: 1; }
+.lince-cartao-link { font-size: .9rem; font-weight: 600; color: $lince-petroleo; }
+.lince-destaque { border-left: 4px solid $lince-ambar; }
+
+// ---------- Rodapé ----------
+.lince-rodape {
+  display: block; position: relative; clear: both; width: 100%; box-sizing: border-box;
+  margin-top: 4rem; background: $lince-noite; color: rgba(#E9F3F3, .75); font-size: .92rem;
+  padding: 2.8rem max(1.5rem, calc(50vw - 560px)) 1.5rem;
+}
+.lince-rodape-colunas { display: grid; gap: 2rem; grid-template-columns: 2fr 1fr 1fr; }
+.lince-rodape a { display: block; color: rgba(#E9F3F3, .8); text-decoration: none; margin: .2rem 0; }
+.lince-rodape a:hover { color: $lince-ambar; }
+.lince-rodape-nome { display: block; font-family: $headings-font-family; font-weight: 700; color: #fff; font-size: 1.15rem; letter-spacing: .06em; }
+.lince-rodape-titulo { display: block; color: $lince-ambar; font-weight: 600; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; margin-bottom: .5rem; }
+.lince-rodape-base { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid rgba(255,255,255,.12); font-size: .82rem; }
+
+@media (max-width: 900px) {
+  .lince-hero-grade, .lince-pilares, .lince-rodape-colunas { grid-template-columns: 1fr; }
+  .lince-hero img { max-width: 180px; order: -1; }
+}
+
+// Página inicial: sem bloco de título vazio, hero colado na navbar
+#title-block-header:empty { display: none; }
+main.content:has(> .lince-hero), main.content:has(> section.lince-hero) { padding-top: 0; margin-top: 0; }
+#quarto-content:has(.lince-hero) { padding-top: 0; margin-top: 0; }

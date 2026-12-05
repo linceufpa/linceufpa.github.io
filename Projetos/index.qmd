@@ -1,0 +1,67 @@
+---
+title: "Projetos"
+subtitle: "Projetos de pesquisa, bancadas didáticas e equipamentos do LINCE."
+page-layout: full
+---
+
+```{=html}
+<section class="lince-secao" id="microrrede">
+  <h2>Projetos de pesquisa</h2>
+  <div class="lince-cartoes">
+    <a class="lince-cartao lince-destaque" href="https://github.com/linceufpa/MicroRede">
+      <span class="lince-rotulo">Em andamento</span>
+      <span class="lince-cartao-nome">MicroRede</span>
+      <span class="lince-cartao-desc">O Campus Universitário de Tucuruí como microrrede: começa pela coleta e análise de
+      dados de consumo e evolui para modelos, otimização e controle, com uma plataforma experimental
+      aberta para pesquisa e ensino.</span>
+      <span class="lince-cartao-link">Repositório →</span>
+    </a>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Bancadas didáticas</h2>
+  <div class="lince-cartoes">
+    <a class="lince-cartao" href="https://github.com/linceufpa/Projeto-Aeropendulo">
+      <span class="lince-rotulo">Controle</span>
+      <span class="lince-cartao-nome">Aeropêndulo</span>
+      <span class="lince-cartao-desc">Identificação de um modelo linear do aeropêndulo.</span>
+      <span class="lince-cartao-link">Repositório →</span>
+    </a>
+    <a class="lince-cartao" href="https://github.com/linceufpa/Laborat-rioControle">
+      <span class="lince-rotulo">Controle</span>
+      <span class="lince-cartao-nome">Laboratório de Controle</span>
+      <span class="lince-cartao-desc">Material das práticas de laboratório de sistemas de controle.</span>
+      <span class="lince-cartao-link">Repositório →</span>
+    </a>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Equipamentos</h2>
+  <div class="lince-cartoes">
+    <a class="lince-cartao" href="https://www.ti.com/tool/LAUNCHXL-F28379D" target="_blank">
+      <span class="lince-rotulo">Controle digital</span>
+      <span class="lince-cartao-nome">LAUNCHXL-F28379D</span>
+      <span class="lince-cartao-desc">LaunchPad do C2000™ Delfino™ TMS320F28379D: duplo núcleo C28x a 200 MHz, ADCs de 16 e 12 bits, HRPWM. Base comum das bancadas de conversores.</span>
+      <span class="lince-cartao-link">Texas Instruments →</span>
+    </a>
+    <a class="lince-cartao" href="https://www.ti.com/tool/BOOSTXL-BUCKCONV" target="_blank">
+      <span class="lince-rotulo">Eletrônica de potência</span>
+      <span class="lince-cartao-nome">BOOSTXL-BUCKCONV</span>
+      <span class="lince-cartao-desc">BoosterPack de conversor Buck com carga dinâmica por software, para controle digital em modo tensão e corrente de pico.</span>
+      <span class="lince-cartao-link">Texas Instruments →</span>
+    </a>
+    <a class="lince-cartao" href="https://www.ti.com/tool/BOOSTXL-3PHGANINV" target="_blank">
+      <span class="lince-rotulo">Eletrônica de potência</span>
+      <span class="lince-cartao-nome">BOOSTXL-3PHGANINV</span>
+      <span class="lince-cartao-desc">Inversor trifásico de 48 V a GaN com sensoriamento de corrente por shunt, até 7 A RMS por fase.</span>
+      <span class="lince-cartao-link">Texas Instruments →</span>
+    </a>
+  </div>
+</section>
+```

@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  title: "LINCE"
+  description: "LINCE — Laboratório de Inteligência, Controle e Eletrônica da Faculdade de Engenharia Elétrica, UFPA, Campus de Tucuruí."
+  site-url: https://linceufpa.github.io
+  favicon: imagens/avatar.png
+  page-navigation: false
+
+  navbar:
+    logo: imagens/avatar.png
+    logo-alt: "LINCE"
+    title: "LINCE"
+    left:
+      - text: "Início"
+        href: index.qmd
+      - text: "Projetos"
+        href: Projetos/index.qmd
+    right:
+      - icon: github
+        href: https://github.com/linceufpa
+        aria-label: GitHub do LINCE
+
+format:
+  html:
+    # lince.scss: tema próprio do laboratório (paleta azul-petróleo + âmbar, a partir do logo).
+    theme:
+      light: [cosmo, lince.scss]
+    toc: false
+    lang: pt
+    include-after-body: _rodape.html

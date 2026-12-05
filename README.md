@@ -1,32 +1,20 @@
-Freelancer Jekyll theme  
-=========================
+# linceufpa.github.io
 
-Jekyll theme based on [Freelancer bootstrap theme ](http://startbootstrap.com/template-overviews/freelancer/)
+Site do **LINCE — Laboratório de Inteligência, Controle e Eletrônica** (FEE · UFPA · Campus de Tucuruí),
+feito em [Quarto](https://quarto.org) e publicado em <https://linceufpa.github.io> pelo GitHub Actions
+(`.github/workflows/publish.yml`, a cada push na `main`).
 
-## How to use
- - Place a image in `/img/portfolio/`
- - Replace `your-email@domain.com` in `_config.yml` with your email address. Refer to [formspree](http://formspree.io/) for more information.
- - Create posts to display your projects. Use the follow as an example:
-```txt
----
-layout: default
-modal-id: 1
-date: 2020-01-18
-img: cabin.png
-alt: image-alt
-project-date: January 2020
-client: The Client
-category: Web Development
-description: The description of the project
+| Arquivo | O quê |
+|---|---|
+| `_quarto.yml` | navbar, tema, rodapé |
+| `index.qmd` | página inicial |
+| `Projetos/index.qmd` | projetos, bancadas e equipamentos |
+| `lince.scss` | tema do laboratório (paleta do logo: azul-petróleo + âmbar) |
+| `_rodape.html` | rodapé |
+| `imagens/avatar.png` | logo |
 
----
+```bash
+quarto preview   # pré-visualização local
 ```
 
-## Demo
-View this jekyll theme in action [here](https://jeromelachaud.com/freelancer-theme)
-
-## Screenshot
-![screenshot](https://raw.githubusercontent.com/jeromelachaud/freelancer-theme/master/screenshot.png)
-
----------
-For more details, read the [documentation](http://jekyllrb.com/)
+Em *Settings → Pages* do repositório, a fonte deve ser **GitHub Actions**.

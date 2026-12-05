@@ -1,0 +1,72 @@
+---
+pagetitle: "LINCE — Laboratório de Inteligência, Controle e Eletrônica · UFPA Tucuruí"
+description: "Laboratório de Inteligência, Controle e Eletrônica da Faculdade de Engenharia Elétrica, UFPA, Campus de Tucuruí."
+image: imagens/avatar.png
+page-layout: full
+---
+
+<!-- Estilos em lince.scss (classes .lince-*). -->
+
+```{=html}
+<section class="lince-hero">
+  <div class="lince-hero-grade">
+    <div>
+      <span class="lince-sigla">UFPA · Campus de Tucuruí · FEE</span>
+      <h1><span class="lince-l">L</span>aboratório de <span class="lince-l">IN</span>teligência, <span class="lince-l">C</span>ontrole e <span class="lince-l">E</span>letrônica</h1>
+      <p>Pesquisa, ensino e desenvolvimento em sistemas de controle, eletrônica de potência e
+      inteligência computacional na Faculdade de Engenharia Elétrica do Campus de Tucuruí.</p>
+      <div class="lince-acoes">
+        <a class="lince-btn lince-btn-primario" href="Projetos/index.html">Conheça os projetos</a>
+        <a class="lince-btn" href="https://github.com/linceufpa">GitHub</a>
+      </div>
+    </div>
+    <img src="imagens/avatar.png" alt="Logo do LINCE: um lince formado por trilhas de circuito">
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>O que fazemos</h2>
+  <div class="lince-pilares">
+    <div class="lince-pilar">
+      <h3><span>I</span>nteligência</h3>
+      <p>Aprendizagem de máquina e métodos baseados em dados para modelar, prever e decidir.</p>
+    </div>
+    <div class="lince-pilar">
+      <h3><span>C</span>ontrole</h3>
+      <p>Identificação de sistemas, controle preditivo e controle baseado em dados.</p>
+    </div>
+    <div class="lince-pilar">
+      <h3><span>E</span>letrônica</h3>
+      <p>Conversores e inversores de potência com controle digital embarcado.</p>
+    </div>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Projetos</h2>
+  <div class="lince-cartoes">
+    <a class="lince-cartao lince-destaque" href="Projetos/index.html#microrrede">
+      <span class="lince-rotulo">Projeto · Novo</span>
+      <span class="lince-cartao-nome">MicroRede</span>
+      <span class="lince-cartao-desc">O Campus de Tucuruí como microrrede: dados, modelos e controle para gestão de energia.</span>
+      <span class="lince-cartao-link">Saiba mais →</span>
+    </a>
+    <a class="lince-cartao" href="https://github.com/linceufpa/Projeto-Aeropendulo">
+      <span class="lince-rotulo">Bancada didática</span>
+      <span class="lince-cartao-nome">Aeropêndulo</span>
+      <span class="lince-cartao-desc">Identificação de um modelo linear do aeropêndulo.</span>
+      <span class="lince-cartao-link">Repositório →</span>
+    </a>
+    <a class="lince-cartao" href="Projetos/index.html">
+      <span class="lince-rotulo">Todos</span>
+      <span class="lince-cartao-nome">Ver todos os projetos</span>
+      <span class="lince-cartao-desc">Projetos, bancadas e equipamentos do laboratório.</span>
+      <span class="lince-cartao-link">Projetos →</span>
+    </a>
+  </div>
+</section>
+```

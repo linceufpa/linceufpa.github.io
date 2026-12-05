@@ -1,0 +1,27 @@
+<!-- Rodapé do site (include-after-body no _quarto.yml); estilo em lince.scss (.lince-rodape) -->
+<footer class="lince-rodape">
+  <div class="lince-rodape-colunas">
+    <div>
+      <span class="lince-rodape-nome">LINCE</span>
+      <span>Laboratório de Inteligência, Controle e Eletrônica<br>
+      Faculdade de Engenharia Elétrica · UFPA · Campus de Tucuruí</span>
+    </div>
+    <nav aria-label="Institucional">
+      <span class="lince-rodape-titulo">Institucional</span>
+      <a href="https://portal.ufpa.br/">UFPA</a>
+      <a href="https://www.camtuc.ufpa.br/">CAMTUC</a>
+      <a href="https://fee.camtuc.ufpa.br/">FEE</a>
+    </nav>
+    <nav aria-label="Contato">
+      <span class="lince-rodape-titulo">Contato</span>
+      <a href="https://github.com/linceufpa">GitHub do LINCE</a>
+      <a href="https://raphateixeira.github.io/">Coordenação: Prof. Raphael Teixeira</a>
+      <a href="mailto:raphaelbt@ufpa.br">raphaelbt@ufpa.br</a>
+    </nav>
+  </div>
+  <div class="lince-rodape-base">© 2026 LINCE · UFPA-CAMTUC-FEE</div>
+</footer>
+<script>
+  // Leva o rodapé para o fim do <body>, fora da área de conteúdo do Quarto.
+  document.body.appendChild(document.querySelector(".lince-rodape"));
+</script>

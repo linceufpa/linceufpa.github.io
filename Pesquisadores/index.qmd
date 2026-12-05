@@ -37,26 +37,7 @@ page-layout: full
 
 ```{=html}
 <section class="lince-secao">
-  <h2>Mestrado</h2>
-  <div class="lince-pessoas">
-    <div class="lince-pessoa">
-      <span class="lince-iniciais">OF</span>
-      <div>
-        <span class="lince-rotulo">Mestrando · PPCA</span>
-        <span class="lince-pessoa-nome">Oséias Dias de Farias</span>
-        <span class="lince-pessoa-desc">Controle preditivo de conjunto finito (FCS-MPC) de um conversor trifásico conectado à rede.</span>
-        <span class="lince-pessoa-links">
-          <a href="https://www.ppca.propesp.ufpa.br/index.php/br/">Programa de Pós-Graduação em Computação Aplicada →</a>
-        </span>
-      </div>
-    </div>
-  </div>
-</section>
-```
-
-```{=html}
-<section class="lince-secao">
-  <h2>Iniciação científica</h2>
+  <h2>Graduação</h2>
   <div class="lince-pessoas">
     <div class="lince-pessoa">
       <span class="lince-iniciais">AS</span>
@@ -80,6 +61,25 @@ page-layout: full
         <span class="lince-rotulo">IC · Eng. Elétrica</span>
         <span class="lince-pessoa-nome">Luiz Felipe Souza de Lima Silva</span>
         <span class="lince-pessoa-desc">Conversores CC-CC (Buck).</span>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Mestrado</h2>
+  <div class="lince-pessoas">
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">OF</span>
+      <div>
+        <span class="lince-rotulo">Mestrando · PPCA</span>
+        <span class="lince-pessoa-nome">Oséias Dias de Farias</span>
+        <span class="lince-pessoa-desc">Controle preditivo de conjunto finito (FCS-MPC) de um conversor trifásico conectado à rede.</span>
+        <span class="lince-pessoa-links">
+          <a href="https://www.ppca.propesp.ufpa.br/index.php/br/">Programa de Pós-Graduação em Computação Aplicada →</a>
+        </span>
       </div>
     </div>
   </div>

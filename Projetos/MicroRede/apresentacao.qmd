@@ -1,0 +1,480 @@
+---
+title: "O Campus de Tucuruí como Microrrede"
+subtitle: "Da microrrede de dados à gestão inteligente de energia — proposta inicial"
+author: "Prof. Dr. Raphael Teixeira"
+institute: "LINCE · Universidade Federal do Pará · Campus Universitário de Tucuruí"
+format: nova-revealjs
+auto-stretch: false   # respeita o width das figuras (o r-stretch as alargava além da margem)
+bibliography: Referencias.bib
+csl: apa.csl
+link-citations: true
+resources:
+  - anims/*.js
+---
+
+<!-- Versão pública da apresentação do projeto MicroRede (repositório privado linceufpa/MicroRede,
+     Apresentacao/Apresentacao.qmd), sem a seção de orçamento. Atualize a partir de lá. -->
+
+# Por que o campus?
+
+- Contexto
+- Pergunta
+- Proposta
+
+## Um campus ao lado de Tucuruí
+
+:::: {.columns}
+::: {.column width="55%"}
+- O CAMTUC fica a poucos quilômetros da **UHE Tucuruí**, mas compra energia como qualquer consumidor de média tensão
+- Clima quente o ano todo (média anual ≈ 28 °C): a **climatização** deve dominar a carga
+- Boa insolação e muitos telhados: espaço para **geração fotovoltaica**
+- Cinco engenharias no campus (Elétrica, Mecânica, Civil, Computação, Sanitária e Ambiental) e os mestrados do PPCA e do PPGINDE
+:::
+::: {.column width="45%" .fragment}
+::: {.callout-question}
+E se o campus inteiro fosse tratado como **uma microrrede** — medida, modelada, otimizada e, aos poucos, controlada — e, ao mesmo tempo, servisse de **laboratório** para os alunos?
+:::
+:::
+::::
+
+::: {.notes}
+Números do campus a confirmar na Fase 0 (levantamento): cursos, área construída, fatura, demanda contratada.
+:::
+
+## A proposta em uma frase
+
+::: {.lead}
+Começar por uma **microrrede de dados** do Campus de Tucuruí e evoluir, por etapas, para um sistema de
+**gestão inteligente de energia** que seja **útil** (custo, qualidade, confiabilidade) e **aberto** (qualquer aluno pode testar uma ideia).
+:::
+
+::: {.panels .fragment}
+::: {.panel}
+**Dados**
+
+medir a fronteira, os prédios e o clima
+:::
+::: {.arrow}
+:::
+::: {.panel}
+**Modelos**
+
+modelos identificados e previsão com IA
+:::
+::: {.arrow}
+:::
+::: {.panel}
+**Otimização**
+
+recomendar contrato, horários e uso
+:::
+::: {.arrow}
+:::
+::: {.panel}
+**Controle**
+
+malha fechada em salas piloto, depois FV e baterias
+:::
+:::
+
+# Do conceito ao campus
+
+- Microrrede
+- O campus visto como microrrede
+- Camadas
+
+## Relembrando: o que é uma microrrede
+
+[Fontes, armazenamento e cargas numa fronteira elétrica definida, controlados como **uma única entidade**, conectada à rede ou ilhada [@lasseter2002].]{.muted}
+
+::: {.nova-svg data-nova-diagram="microrrede" style="max-width: 1280px; margin: 0 auto;"}
+:::
+
+## O campus visto como microrrede
+
+::: {.nova-svg data-nova-diagram="campus-microrrede"}
+:::
+
+::: {.muted .smaller}
+Os recursos do segundo passo ainda **não existem** (ou não sabemos se existem): são o que a proposta pretende avaliar a longo prazo.
+:::
+
+## O que muda em relação à microrrede "de livro"
+
+| | Microrrede de referência | Campus de Tucuruí (hoje) |
+|:--|:--|:--|
+| Fronteira e PCC | definidos no projeto | [subestação do campus]{.hl} — já existe |
+| Geração local | FV, eólica, diesel | nenhuma conhecida (a levantar) |
+| Armazenamento | baterias | nenhum |
+| Carga dominante | genérica | [climatização]{.hl} (hipótese) |
+| Objetivo principal | estabilidade, ilhamento | [custo, demanda e qualidade]{.hl} |
+| Medição | monitoramento completo | fatura mensal |
+
+: {tbl-colwidths="[28,32,40]"}
+
+::: {.takeaway .fragment}
+No começo, o campus é uma microrrede **só de cargas**: começamos por um **módulo de laboratório**, com geração, armazenamento e controle reais, e pela **medição essencial** do campus.
+:::
+
+## Camadas do sistema
+
+::: {.nova-svg data-nova-diagram="camadas-ems"}
+:::
+
+# O sistema
+
+- Topologia
+- Do laboratório ao campus
+- Kit inicial
+- Controle
+
+## Topologia de referência
+
+![](imgs/topologia.svg){width="100%"}
+
+::: {.muted .smaller}
+Microrrede híbrida CA/CC: FV, baterias e cargas CC num barramento CC; cargas por prioridade no barramento CA; PCC na subestação. M: ponto de medição.
+:::
+
+## Do laboratório ao campus
+
+![](imgs/escalonamento.svg){width="92%"}
+
+::: {.takeaway .fragment}
+Validar no laboratório, replicar no prédio piloto e no campus, **sempre com as mesmas interfaces**.
+:::
+
+## O kit inicial do laboratório
+
+:::: {.columns}
+::: {.column width="60%"}
+![](imgs/laboratorio.svg){width="100%"}
+:::
+::: {.column width="40%" .smaller}
+- **FV** de pequena escala, expansível
+- **Baterias** que armazenam a FV e atendem **cargas locais**
+- **Inversor robusto** para **injetar na rede** do campus
+- **Conversores abertos**, placas de controle e computadores industriais: o controle propriamente dito
+:::
+::::
+
+## Dois níveis de controle para começar
+
+![](imgs/hierarquia.svg){width="72%"}
+
+::: {.muted .smaller}
+**Básico**: malhas internas e primário (injeção na rede, cargas locais, máxima potência). **Intermediário**: secundário, partilha entre módulos, ilhamento e reconexão. Detalhes na apresentação técnica.
+:::
+
+# Microrrede de dados
+
+- Medição
+- Plataforma
+- O que já entrega
+
+## Primeiro, uma microrrede de dados
+
+::: {.nova-svg data-nova-diagram="microrrede-dados"}
+:::
+
+::: {.muted .smaller}
+Mesma topologia da rede elétrica, agora em dados: cada medidor é um nó, a plataforma é o "barramento".
+:::
+
+## O que a microrrede de dados já entrega
+
+:::: {.columns}
+::: {.column width="50%"}
+**Sem nenhum controle**
+
+- Revisão do **contrato de demanda** e da modalidade tarifária
+- Correção do **fator de potência**
+- Detecção de **desperdício** (cargas ligadas fora de hora)
+- Diagnóstico de **qualidade de energia**
+- **Painel público**: o campus vê o próprio consumo
+:::
+::: {.column width="50%" .fragment}
+**Base para o que vem depois**
+
+- Histórico para **modelos identificados**
+- Dados para **previsão** com IA e *deep learning*
+- Cenários para o **gêmeo digital**
+- Dimensionamento de **FV e baterias** com dados reais
+- Material para **disciplinas** e trabalhos de alunos
+:::
+::::
+
+::: {.callout-insight .fragment}
+Só gestão, sem novas fontes, já trouxe economia na própria UFPA.
+:::
+
+::: {.notes}
+Projeto de gestão energética da UFPA: economia de mais de R$ 1,5 milhão [@ufpagestao].
+:::
+
+## Demanda contratada e posto de ponta
+
+::: {.nova-svg data-nova-diagram="curva-demanda"}
+:::
+
+::: {.muted .smaller}
+Consumidor do Grupo A: a fatura cobra energia por posto tarifário **e** a demanda (kW, integrada em 15 min), com multa por ultrapassagem [@aneel1000].
+:::
+
+# Da medição ao controle
+
+- Escalas de tempo
+- Ferramentas
+- Climatização
+- Qualidade e ativos
+
+## Um campus, vários problemas
+
+::: {.nova-svg data-nova-diagram="escalas-tempo"}
+:::
+
+## Problema × ferramenta
+
+| Problema no campus | Ferramenta | Horizonte |
+|:--|:--|:--|
+| Previsão de carga e de geração FV | [IA · *deep learning*]{.hl} | 15 min – 48 h |
+| Comportamento térmico das salas | [modelos identificados]{.hl} | min – h |
+| Contrato, horários, despacho de FV e baterias | [otimização]{.hl} | 15 min – meses |
+| Climatização em malha fechada | [controle baseado em dados]{.hl} | min – h |
+| Anomalias, falhas, desperdício | IA (classificação, detecção) | contínuo |
+| Comparação justa entre abordagens | gêmeo digital + *benchmark* aberto | — |
+
+: {tbl-colwidths="[40,38,22]"}
+
+::: {.takeaway .fragment}
+A escolha de cada método fica para os trabalhos: a plataforma é que precisa ser **comum**.
+:::
+
+## Gestão por otimização
+
+::: {.panels}
+::: {.panel}
+**Previsões**
+
+carga, geração FV, temperatura externa, ocupação
+:::
+::: {.arrow}
+:::
+::: {.panel}
+**Otimização**
+
+custo da energia, demanda faturada, conforto, limites dos equipamentos
+:::
+::: {.arrow}
+:::
+::: {.panel}
+**Decisão**
+
+primeiro **recomendação** ao gestor; depois **comando** automático
+:::
+:::
+
+::: {.takeaway .fragment}
+A mesma formulação serve ao contrato (meses), ao horário de ponta (horas) e às baterias (minutos), quando houver.
+:::
+
+## Climatização: a "bateria térmica" do campus
+
+:::: {.columns}
+::: {.column width="50%"}
+- Salas e laboratórios têm **inércia térmica**: pré-resfriar antes da ponta desloca carga sem bateria
+- O comportamento térmico vem de **modelos identificados** a partir dos dados de temperatura, ocupação e clima
+- Ou diretamente de **controle baseado em dados**, sem modelo explícito
+- Atuadores baratos em **salas piloto**: o primeiro controle em malha fechada cabe no orçamento inicial
+:::
+::: {.column width="50%" .fragment}
+::: {.callout-insight}
+Controle de climatização com previsão e otimização é tema maduro [@oldewurtel2012; @drgona2020]; o que falta é validar em **clima equatorial**,
+com equipamentos comuns de climatização e ocupação de campus.
+:::
+:::
+::::
+
+## Qualidade de energia e saúde dos ativos
+
+- **Qualidade**: harmônicos, desequilíbrio, afundamentos vindos da rede
+- **Transformador da subestação**: carregamento e condição do equipamento, para manutenção preditiva
+- **Cargas críticas**: servidores, laboratórios, câmaras frias — candidatas a um **ilhamento parcial** no futuro
+
+::: {.takeaway .fragment}
+O mesmo dado de medição serve a três problemas: **fatura**, **qualidade** e **manutenção**.
+:::
+
+## O que já temos no grupo
+
+:::: {.columns}
+::: {.column width="50%"}
+**Infraestrutura**
+
+- Laboratório de eletrônica de potência e controle
+- Bancada de ensaios em tempo real
+- Estudos de microrredes em andamento
+- Com o recurso inicial: o **kit do laboratório**
+:::
+::: {.column width="50%"}
+**Competências**
+
+- Modelos identificados e otimização
+- Controle baseado em dados
+- Inteligência artificial e *deep learning*
+- Diagnóstico de equipamentos de potência
+:::
+::::
+
+::: {.takeaway .fragment}
+O campus é o **sistema real** que faltava para juntar essas linhas.
+:::
+
+# Plataforma experimental aberta
+
+- Gêmeo digital
+- Sandbox
+- Segurança
+
+## Campus, gêmeo digital e *sandbox*
+
+::: {.nova-svg data-nova-diagram="plataforma-aberta"}
+:::
+
+## Princípios da plataforma
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Dados abertos** (anonimizados) com formato e dicionário documentados
+- **Interface de acesso** única para ler medições e propor comandos
+- **Gêmeo digital** do campus para testar sem risco
+- *Benchmark*: mesmos dados, mesmas métricas
+:::
+::: {.column width="50%"}
+- **Supervisor** independente: limites, *fallback*, registro de tudo
+- Software livre e versionado
+- **Formação**: disciplinas, IC e TCC na graduação; mestrado no PPCA e no PPGINDE
+:::
+::::
+
+::: {.callout-warning .fragment title="Segurança primeiro"}
+Nenhum algoritmo de aluno atua diretamente no campus: passa pelo gêmeo, pela bancada e pelo supervisor.
+:::
+
+# Experiências similares
+
+- Brasil
+- Exterior
+
+## Campi como microrredes {.smaller}
+
+| Onde | O que tem | O que aproveitar |
+|:--|:--|:--|
+| Unicamp — CampusGrid [@campusgridnews] | 565 kWp FV, BESS de 1 MW, gerador a gás, P&D ANEEL | escala e modelo de financiamento |
+| UFC — Campus do Pici [@ufc2020] | microrrede em laboratório com gestão própria | começar pequeno, software próprio |
+| UFPA — SIMA, Belém [@sima2026] | FV, baterias, ônibus e barco elétricos | parceria regional (Norte Energia) |
+| UC San Diego [@washom2013] | microrrede de dezenas de MW, *living lab* | integração pesquisa–operação |
+| IIT Chicago [@shahidehpour2013] | gestão hierárquica do campus | arquitetura |
+| Chalmers; U. Regina [@regina2025] | campus como *testbed* aberto | plataforma para terceiros |
+
+: {tbl-colwidths="[30,38,32]"}
+
+## O que é diferente aqui
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Clima equatorial**: climatização o ano todo
+- Campus do **interior da Amazônia**, ao lado de uma grande hidrelétrica
+- **Dados primeiro**: microrrede de dados antes de investir em geração
+:::
+::: {.column width="50%"}
+- Investimento **incremental**, em etapas
+- Plataforma **aberta ao ensino**, não só à pesquisa
+- Integração com a bancada de conversores já existente
+:::
+::::
+
+::: {.takeaway .fragment}
+Um *living lab* de energia feito para ensinar com um sistema real.
+:::
+
+# Plano de trabalho
+
+- Fases
+- Vínculos
+- Próximos passos
+
+## Fases
+
+::: {.timeline .incremental}
+- **F0 · 2026–27** Levantamento: diagrama unifilar, faturas, cargas e telhados [você está aqui]{.now}
+- **F1 · 2027** Laboratório (FV, baterias, inversor, conversores) e medição essencial
+- **F2 · 2027–28** Controle básico e intermediário no laboratório
+- **F3 · 2028** Modelos, previsão, gêmeo digital e gestão
+- **F4 · 2028–29** Controle em salas piloto (climatização)
+- **F5 · nova captação** Ampliação: FV e baterias em escala de prédio e campus
+:::
+
+## Formação de alunos
+
+:::: {.columns}
+::: {.column width="50%"}
+**Metas (36 meses)**
+
+- ≥ **12** iniciações científicas
+- ≥ **12** trabalhos de conclusão de curso
+- ≥ **4** disciplinas usando o sistema
+- ≥ **8** dissertações: **4 PPCA** e **4 PPGINDE**
+:::
+::: {.column width="50%"}
+**Como**
+
+- Cada parte do sistema é um tema de trabalho
+- O laboratório, em baixa tensão, permite ensaiar com segurança
+- A plataforma aberta dá continuidade: cada trabalho parte dos dados, modelos e códigos dos anteriores
+:::
+::::
+
+## Como isso vira projetos
+
+:::: {.columns}
+::: {.column width="50%"}
+**Formação de alunos**
+
+- Graduação: disciplinas; IC na montagem e nos ensaios do laboratório, nas placas de controle, na medição e na previsão; TCC (contrato de demanda, FV + baterias, modelo térmico, conversores)
+- Mestrado PPCA: gêmeo digital; previsão com *deep learning*; gestão e controle baseados em dados
+- Mestrado PPGINDE: FV e armazenamento; conversores e conexão à rede; controle da microrrede; qualidade de energia
+:::
+::: {.column width="50%"}
+**Financiamento**
+
+- Recurso inicial: F0–F4, com prioridade para o laboratório
+- P&D ANEEL com a distribuidora ou a Eletronorte (F5)
+- Lei 14.300 [@lei14300]: geração distribuída no campus
+:::
+::::
+
+## Próximos passos (F0)
+
+- [ ] Obter o **diagrama unifilar** e os dados da subestação com a prefeitura do campus
+- [ ] Reunir **12–36 faturas** (energia por posto, demanda medida, ultrapassagens, reativo)
+- [ ] Inventário de **cargas** (climatização por prédio) e de **telhados**
+- [ ] Definir os **pontos de medição** e cotar os itens do orçamento
+- [ ] Conversar com a FEE, FEM e Computação: quem entra, com quais disciplinas
+- [ ] Primeiro estudo **só com faturas** (curva típica + contrato ótimo)
+
+::: {.callout-question .fragment}
+Que dados a administração do campus já tem — e quem pode nos dar acesso a eles?
+:::
+
+## Referências {.smaller .scrollable}
+
+::: {#refs}
+:::
+
+<script src="anims/microrredes.js"></script>
+<script src="anims/campus.js"></script>
+<script src="anims/nova-anim.js"></script>
+<script src="anims/microrredes-anim.js"></script>
+
+{{< include _encerramento.qmd >}}

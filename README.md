@@ -8,7 +8,11 @@ feito em [Quarto](https://quarto.org) e publicado em <https://linceufpa.github.i
 |---|---|
 | `_quarto.yml` | navbar, tema, rodapé |
 | `index.qmd` | página inicial |
+| `Pesquisadores/index.qmd` | professores e estudantes |
 | `Projetos/index.qmd` | projetos, bancadas e equipamentos |
+| `Projetos/MicroRede/apresentacao.qmd` | apresentação pública do projeto MicroRede (slides `nova-revealjs`, sem orçamento; fonte no repositório privado `linceufpa/MicroRede`) |
+| `_extensions/nova/` | tema de slides Nova |
+| `imagens/icones/` | ícones dos temas (SVG) |
 | `lince.scss` | tema do laboratório (paleta do logo: azul-petróleo + âmbar) |
 | `_rodape.html` | rodapé |
 | `imagens/avatar.png` | logo |

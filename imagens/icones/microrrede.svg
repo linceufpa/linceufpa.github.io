@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Microrrede">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2A30"/><stop offset="1" stop-color="#13606A"/></linearGradient></defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <path d="M8 40H56" stroke="#7FD0D4" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M16 40V31M32 40V30M48 40V31" stroke="#7FD0D4" stroke-width="2"/>
+  <circle cx="16" cy="21" r="5" fill="#F2A33A"/>
+  <path d="M16 11V13M16 29V31M6 21H8M24 21H26M9 14L10.5 15.5M21.5 26.5L23 28M9 28L10.5 26.5M21.5 15.5L23 14" stroke="#F2A33A" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M25 30V20L32 14L39 20V30Z" fill="#fff"/>
+  <rect x="30" y="23" width="4" height="7" fill="#13606A"/>
+  <rect x="43" y="20" width="10" height="12" rx="2" fill="none" stroke="#fff" stroke-width="2.2"/>
+  <rect x="46" y="18" width="4" height="2" fill="#fff"/>
+  <rect x="45.5" y="25" width="5" height="4.5" fill="#F2A33A"/>
+  <circle cx="16" cy="40" r="2.6" fill="#fff"/><circle cx="32" cy="40" r="2.6" fill="#fff"/><circle cx="48" cy="40" r="2.6" fill="#fff"/>
+  <path d="M20 50H44" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+</svg>

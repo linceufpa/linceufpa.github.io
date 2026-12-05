@@ -58,7 +58,7 @@ $font-size-root: 17px;
   position: relative; display: grid; gap: 3rem; align-items: center;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
 }
-.lince-hero img {
+.lince-hero-grade > img {
   width: 100%; max-width: 300px; justify-self: center; border-radius: 50%;
   box-shadow: 0 0 0 6px rgba($lince-ambar, .35), 0 20px 50px rgba(0,0,0,.35);
 }
@@ -139,7 +139,7 @@ a.lince-cartao:hover {
 
 @media (max-width: 900px) {
   .lince-hero-grade, .lince-pilares, .lince-rodape-colunas { grid-template-columns: 1fr; }
-  .lince-hero img { max-width: 180px; order: -1; }
+  .lince-hero-grade > img { max-width: 180px; order: -1; }
 }
 
 // Página inicial: sem bloco de título vazio, hero colado na navbar
@@ -167,3 +167,21 @@ main.content:has(> .lince-hero), main.content:has(> section.lince-hero) { paddin
 .lince-pessoa-links { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .2rem; }
 .lince-pessoa-links a { font-size: .9rem; font-weight: 600; color: $lince-petroleo; text-decoration: none; }
 .lince-pessoa-links a:hover { color: $lince-ambar; }
+
+// ---------- Logo UFPA ao lado do nome (hero) ----------
+.lince-titulo { display: flex; align-items: center; gap: 1.4rem; margin-bottom: 1.1rem; }
+.lince-titulo h1 { margin: 0; }
+.lince-ufpa {
+  flex: none; height: clamp(90px, 11vw, 140px); width: auto;
+  padding-right: 1.4rem; border-right: 1px solid rgba(255,255,255,.25);
+}
+
+// ---------- Ícones temáticos ----------
+.lince-icone { width: 56px; height: 56px; display: block; margin-bottom: .9rem;
+  filter: drop-shadow(0 4px 10px rgba($lince-noite, .18)); }
+.lince-icone-p { width: 44px; height: 44px; margin-bottom: .35rem; }
+
+@media (max-width: 600px) {
+  .lince-titulo { flex-direction: column; align-items: flex-start; }
+  .lince-ufpa { border-right: none; padding-right: 0; height: 80px; }
+}

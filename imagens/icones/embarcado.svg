@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Controle digital embarcado">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B2A30"/><stop offset="1" stop-color="#13606A"/></linearGradient></defs>
+  <rect width="64" height="64" rx="16" fill="url(#g)"/>
+  <g stroke="#7FD0D4" stroke-width="2.2" stroke-linecap="round">
+    <path d="M24 12V18M32 12V18M40 12V18M24 46V52M32 46V52M40 46V52M12 24H18M12 32H18M12 40H18M46 24H52M46 32H52M46 40H52"/>
+  </g>
+  <rect x="18" y="18" width="28" height="28" rx="4" fill="#fff"/>
+  <rect x="24" y="24" width="16" height="16" rx="2" fill="#13606A"/>
+  <path d="M27 35L30 29L33 33L37 27" stroke="#F2A33A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

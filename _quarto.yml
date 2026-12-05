@@ -15,6 +15,8 @@ website:
     left:
       - text: "Início"
         href: index.qmd
+      - text: "Pesquisadores"
+        href: Pesquisadores/index.qmd
       - text: "Projetos"
         href: Projetos/index.qmd
     right:

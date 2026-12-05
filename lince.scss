@@ -146,3 +146,24 @@ a.lince-cartao:hover {
 #title-block-header:empty { display: none; }
 main.content:has(> .lince-hero), main.content:has(> section.lince-hero) { padding-top: 0; margin-top: 0; }
 #quarto-content:has(.lince-hero) { padding-top: 0; margin-top: 0; }
+
+// ---------- Pesquisadores ----------
+.lince-pessoas { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.lince-pessoa {
+  display: flex; gap: 1.1rem; align-items: flex-start;
+  background: #fff; border-radius: 14px; padding: 1.3rem 1.4rem;
+  border: 1px solid rgba($lince-petroleo, .14);
+}
+.lince-pessoa > div { display: flex; flex-direction: column; gap: .3rem; }
+.lince-iniciais {
+  flex: none; width: 56px; height: 56px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: $headings-font-family; font-weight: 700; font-size: 1.1rem; letter-spacing: .04em;
+  color: #fff; background: linear-gradient(145deg, $lince-petroleo, $lince-agua);
+  box-shadow: 0 0 0 3px rgba($lince-ambar, .45);
+}
+.lince-pessoa-nome { font-family: $headings-font-family; font-weight: 600; font-size: 1.12rem; color: $lince-tinta; }
+.lince-pessoa-desc { font-size: .94rem; color: rgba($lince-tinta, .75); }
+.lince-pessoa-links { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .2rem; }
+.lince-pessoa-links a { font-size: .9rem; font-weight: 600; color: $lince-petroleo; text-decoration: none; }
+.lince-pessoa-links a:hover { color: $lince-ambar; }

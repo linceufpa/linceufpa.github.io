@@ -1,0 +1,87 @@
+---
+title: "Pesquisadores"
+subtitle: "Professores e estudantes do LINCE."
+page-layout: full
+---
+
+```{=html}
+<section class="lince-secao">
+  <h2>Professores</h2>
+  <div class="lince-pessoas">
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">RT</span>
+      <div>
+        <span class="lince-rotulo">Prof. Dr. · FEE/UFPA</span>
+        <span class="lince-pessoa-nome">Raphael Barros Teixeira</span>
+        <span class="lince-pessoa-desc">Controle preditivo, identificação de sistemas e controle baseado em dados aplicados a conversores de potência.</span>
+        <span class="lince-pessoa-links">
+          <a href="https://raphateixeira.github.io/">Site pessoal →</a>
+          <a href="http://lattes.cnpq.br/4902824086591521">Lattes →</a>
+        </span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">CS</span>
+      <div>
+        <span class="lince-rotulo">Prof. Dr. · UFPA</span>
+        <span class="lince-pessoa-nome">Cleison Daniel Silva</span>
+        <span class="lince-pessoa-desc">Professor do PPCA.</span>
+        <span class="lince-pessoa-links">
+          <a href="https://www.ppca.propesp.ufpa.br/index.php/br/">PPCA →</a>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Mestrado</h2>
+  <div class="lince-pessoas">
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">OF</span>
+      <div>
+        <span class="lince-rotulo">Mestrando · PPCA</span>
+        <span class="lince-pessoa-nome">Oséias Dias de Farias</span>
+        <span class="lince-pessoa-desc">Controle preditivo de conjunto finito (FCS-MPC) de um conversor trifásico conectado à rede.</span>
+        <span class="lince-pessoa-links">
+          <a href="https://www.ppca.propesp.ufpa.br/index.php/br/">Programa de Pós-Graduação em Computação Aplicada →</a>
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Iniciação científica</h2>
+  <div class="lince-pessoas">
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">AS</span>
+      <div>
+        <span class="lince-rotulo">IC · Eng. Elétrica</span>
+        <span class="lince-pessoa-nome">Alessandra Gabrielly Costa de Sousa</span>
+        <span class="lince-pessoa-desc">Controle do inversor trifásico.</span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">KO</span>
+      <div>
+        <span class="lince-rotulo">IC · Eng. Elétrica</span>
+        <span class="lince-pessoa-nome">Kauã dos Santos Oliveira</span>
+        <span class="lince-pessoa-desc">Retificador.</span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">LS</span>
+      <div>
+        <span class="lince-rotulo">IC · Eng. Elétrica</span>
+        <span class="lince-pessoa-nome">Luiz Felipe Souza de Lima Silva</span>
+        <span class="lince-pessoa-desc">Conversores CC-CC (Buck).</span>
+      </div>
+    </div>
+  </div>
+</section>
+```

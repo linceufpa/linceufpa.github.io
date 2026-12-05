@@ -52,7 +52,7 @@ page-layout: full
       <div>
         <span class="lince-rotulo">IC · Eng. Elétrica</span>
         <span class="lince-pessoa-nome">Kauã dos Santos Oliveira</span>
-        <span class="lince-pessoa-desc">Retificador.</span>
+        <span class="lince-pessoa-desc">Identificação de conversores de potência.</span>
       </div>
     </div>
     <div class="lince-pessoa">

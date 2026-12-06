@@ -17,6 +17,24 @@ page-layout: full
       aberta para pesquisa e ensino.</span>
       <span class="lince-cartao-link">Apresentação do projeto →</span>
     </a>
+    <div class="lince-cartao">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/controle.svg" alt="">
+      <span class="lince-rotulo">Em andamento</span>
+      <span class="lince-cartao-nome">Identificação do nível de jusante</span>
+      <span class="lince-cartao-desc">Modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí:
+      previsão probabilística condicionada ao despacho, previsão diária com usinas a montante e chuva, e controle
+      preditivo estocástico do vertedouro. Parte da dissertação de Wanderley Pereira dos Santos (2026).</span>
+      <span class="lince-cartao-link">Repositório privado</span>
+    </div>
+    <div class="lince-cartao">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/inteligencia.svg" alt="">
+      <span class="lince-rotulo">Em andamento</span>
+      <span class="lince-cartao-nome">Imputação de séries de insolação</span>
+      <span class="lince-cartao-desc">Imputação de séries mensais de insolação do INMET por modelos no espaço de estados
+      (filtro e suavizador de Kalman), para planejamento fotovoltaico na Amazônia. Parte do TCC de
+      Diego Guimarães dos Santos (2026).</span>
+      <span class="lince-cartao-link">Repositório privado</span>
+    </div>
   </div>
 </section>
 ```

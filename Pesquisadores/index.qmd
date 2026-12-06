@@ -85,3 +85,30 @@ page-layout: full
   </div>
 </section>
 ```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Egressos</h2>
+  <div class="lince-pessoas">
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">WS</span>
+      <div>
+        <span class="lince-rotulo">Mestre · 2026</span>
+        <span class="lince-pessoa-nome">Wanderley Pereira dos Santos</span>
+        <span class="lince-pessoa-desc">Modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí por redes neurais artificiais.</span>
+        <span class="lince-pessoa-links">
+          <a href="https://repositorio.ufpa.br/items/9e24becc-5512-4e8c-8e5a-f0ed069fd456">Dissertação →</a>
+        </span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">DS</span>
+      <div>
+        <span class="lince-rotulo">TCC · Eng. Elétrica · 2026</span>
+        <span class="lince-pessoa-nome">Diego Guimarães dos Santos</span>
+        <span class="lince-pessoa-desc">Imputação de séries mensais de insolação por modelos no espaço de estados.</span>
+      </div>
+    </div>
+  </div>
+</section>
+```

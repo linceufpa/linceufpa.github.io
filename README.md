@@ -8,6 +8,7 @@ feito em [Quarto](https://quarto.org) e publicado em <https://linceufpa.github.i
 |---|---|
 | `_quarto.yml` | navbar, tema, rodapé |
 | `index.qmd` | página inicial |
+| `Grupo/index.qmd` | grupo de pesquisa no DGP/CNPq, vínculo com o PPCA, linhas e pesquisadores (sem estudantes) |
 | `Pesquisadores/index.qmd` | professores e estudantes |
 | `Projetos/index.qmd` | projetos, bancadas e equipamentos |
 | `Projetos/MicroRede/apresentacao.qmd` | apresentação pública do projeto MicroRede (slides `nova-revealjs`, sem orçamento; fonte no repositório privado `linceufpa/MicroRede`) |

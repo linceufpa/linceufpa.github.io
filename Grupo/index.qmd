@@ -1,0 +1,91 @@
+---
+title: "Grupo de Pesquisa"
+subtitle: "O LINCE é um grupo de pesquisa cadastrado no Diretório dos Grupos de Pesquisa do CNPq, vinculado ao Programa de Pós-Graduação em Computação Aplicada (PPCA/UFPA)."
+page-layout: full
+---
+
+<!-- Dados do espelho do grupo no DGP/CNPq (dgp.cnpq.br/dgp/espelhogrupo/773244), lidos em 2026-12-07.
+     Estudantes não são listados aqui: nomes e condições no DGP ainda estão sendo ajustados. -->
+
+```{=html}
+<section class="lince-secao">
+  <h2>Diretório dos Grupos de Pesquisa do CNPq</h2>
+  <div class="lince-cartoes">
+    <a class="lince-cartao lince-destaque" href="http://dgp.cnpq.br/dgp/espelhogrupo/773244">
+      <span class="lince-rotulo">CNPq · DGP · Desde 2018</span>
+      <span class="lince-cartao-nome">Laboratório de INteligência, Controle e Eletrônica (LINCE - UFPA)</span>
+      <span class="lince-cartao-desc">Área predominante: Engenharias; Engenharia Elétrica.<br>
+      Instituição: Universidade Federal do Pará (UFPA), Campus Universitário de Tucuruí.<br>
+      Líderes: Cleison Daniel Silva e Raphael Barros Teixeira.</span>
+      <span class="lince-cartao-link">Espelho do grupo no CNPq →</span>
+    </a>
+    <a class="lince-cartao" href="https://www.ppca.propesp.ufpa.br/index.php/br/">
+      <span class="lince-rotulo">Pós-graduação</span>
+      <span class="lince-cartao-nome">PPCA · Computação Aplicada</span>
+      <span class="lince-cartao-desc">O grupo reúne docentes e discentes do Programa de Pós-Graduação em Computação Aplicada
+      (Núcleo de Desenvolvimento Amazônico em Engenharia, NDAE) e das Faculdades de Engenharia Elétrica e de
+      Engenharia da Computação do Campus de Tucuruí.</span>
+      <span class="lince-cartao-link">Site do PPCA →</span>
+    </a>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Linhas de pesquisa</h2>
+  <div class="lince-pilares">
+    <div class="lince-pilar">
+      <img class="lince-icone" src="../imagens/icones/controle.svg" alt="">
+      <h3>Inteligência Artificial e Controle</h3>
+      <p>Modelagem e identificação de sistemas, controle preditivo e controle baseado em dados.</p>
+    </div>
+    <div class="lince-pilar">
+      <img class="lince-icone" src="../imagens/icones/inteligencia.svg" alt="">
+      <h3>Aprendizado de Máquina para Processamento de Linguagem Natural</h3>
+      <p>Classificação textual por técnicas de processamento de linguagem natural (PLN).</p>
+    </div>
+    <div class="lince-pilar">
+      <img class="lince-icone" src="../imagens/icones/eletronica.svg" alt="">
+      <h3>Desenvolvimento de Sistemas de Interface Cérebro-Máquina</h3>
+      <p>Estudo e desenvolvimento de interfaces cérebro-máquina (ICMs).</p>
+    </div>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Pesquisadores do grupo</h2>
+  <div class="lince-pessoas">
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">CS</span>
+      <div>
+        <span class="lince-rotulo">Líder · Doutorado</span>
+        <span class="lince-pessoa-nome">Cleison Daniel Silva</span>
+        <span class="lince-pessoa-desc">Professor da UFPA e do PPCA.</span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">RT</span>
+      <div>
+        <span class="lince-rotulo">Líder · Doutorado</span>
+        <span class="lince-pessoa-nome">Raphael Barros Teixeira</span>
+        <span class="lince-pessoa-desc">Professor da Faculdade de Engenharia Elétrica (FEE/UFPA).</span>
+        <span class="lince-pessoa-links">
+          <a href="https://raphateixeira.github.io/">Site pessoal →</a>
+          <a href="http://lattes.cnpq.br/4902824086591521">Lattes →</a>
+        </span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">JC</span>
+      <div>
+        <span class="lince-rotulo">Pesquisador · Doutorado</span>
+        <span class="lince-pessoa-nome">Jefferson Souza Costa</span>
+        <span class="lince-pessoa-desc">Pesquisador do grupo desde 2025.</span>
+      </div>
+    </div>
+  </div>
+</section>
+```

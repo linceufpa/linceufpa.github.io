@@ -45,6 +45,7 @@ page-layout: full
         <span class="lince-rotulo">IC · Eng. Elétrica</span>
         <span class="lince-pessoa-nome">Alessandra Gabrielly Costa de Sousa</span>
         <span class="lince-pessoa-desc">Controle do inversor trifásico.</span>
+        <span class="lince-pessoa-links"><a href="https://linceufpa.github.io/InversorTrifasico/">Inversor trifásico →</a></span>
       </div>
     </div>
     <div class="lince-pessoa">
@@ -53,6 +54,7 @@ page-layout: full
         <span class="lince-rotulo">IC · Eng. Elétrica</span>
         <span class="lince-pessoa-nome">Kauã dos Santos Oliveira</span>
         <span class="lince-pessoa-desc">Identificação de conversores de potência.</span>
+        <span class="lince-pessoa-links"><a href="https://linceufpa.github.io/ConversoresCCCC/#buck">Conversor buck →</a></span>
       </div>
     </div>
     <div class="lince-pessoa">
@@ -61,6 +63,7 @@ page-layout: full
         <span class="lince-rotulo">IC · Eng. Elétrica</span>
         <span class="lince-pessoa-nome">Luiz Felipe Souza de Lima Silva</span>
         <span class="lince-pessoa-desc">Conversores CC-CC (Buck).</span>
+        <span class="lince-pessoa-links"><a href="https://linceufpa.github.io/ConversoresCCCC/#cc2cc">Conversores CC-CC →</a></span>
       </div>
     </div>
   </div>
@@ -102,11 +105,38 @@ page-layout: full
       </div>
     </div>
     <div class="lince-pessoa">
+      <span class="lince-iniciais">RS</span>
+      <div>
+        <span class="lince-rotulo">Mestre · PPCA · 2026</span>
+        <span class="lince-pessoa-nome">Raphael Saraiva de Sousa</span>
+        <span class="lince-pessoa-desc">Detecção de malária em esfregaços sanguíneos por redes neurais convolucionais.</span>
+        <span class="lince-pessoa-links"><a href="https://linceufpa.github.io/DiagnosticoMalaria/">Trabalho →</a></span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">OO</span>
+      <div>
+        <span class="lince-rotulo">Mestre · PPCA · 2024</span>
+        <span class="lince-pessoa-nome">Otacílio Rodrigues Oliveira Filho</span>
+        <span class="lince-pessoa-desc">Diagnóstico de transformadores por análise de gases dissolvidos (DGA).</span>
+        <span class="lince-pessoa-links"><a href="https://linceufpa.github.io/AnaliseDGA/">Trabalho →</a></span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
       <span class="lince-iniciais">DS</span>
       <div>
         <span class="lince-rotulo">TCC · Eng. Elétrica · 2026</span>
         <span class="lince-pessoa-nome">Diego Guimarães dos Santos</span>
         <span class="lince-pessoa-desc">Imputação de séries mensais de insolação por modelos no espaço de estados.</span>
+      </div>
+    </div>
+    <div class="lince-pessoa">
+      <span class="lince-iniciais">DJ</span>
+      <div>
+        <span class="lince-rotulo">TCC · Eng. Elétrica · 2023</span>
+        <span class="lince-pessoa-nome">Diego Antonio Silva de Jesus</span>
+        <span class="lince-pessoa-desc">Sintonia de controladores PID por algoritmos genéticos.</span>
+        <span class="lince-pessoa-links"><a href="https://linceufpa.github.io/PIDAlgoritmoGenetico/">Trabalho →</a></span>
       </div>
     </div>
   </div>

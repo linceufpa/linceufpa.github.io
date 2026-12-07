@@ -41,6 +41,38 @@ page-layout: full
 
 ```{=html}
 <section class="lince-secao">
+  <h2>Bancadas de eletrônica de potência</h2>
+  <div class="lince-cartoes">
+    <a class="lince-cartao" href="https://linceufpa.github.io/InversorTrifasico/">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/eletronica.svg" alt="">
+      <span class="lince-rotulo">Em andamento · IC</span>
+      <span class="lince-cartao-nome">Inversor trifásico</span>
+      <span class="lince-cartao-desc">Bancada do BOOSTXL-3PHGANINV com carga RL: malha aberta, identificação ARX, PI,
+      FCS-MPC, MPC adaptativo e Koopman, com firmware C2000, além das simulações do inversor conectado à rede.</span>
+      <span class="lince-cartao-link">Site do projeto →</span>
+    </a>
+    <a class="lince-cartao" href="https://linceufpa.github.io/ConversoresCCCC/">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/eletronica.svg" alt="">
+      <span class="lince-rotulo">Em andamento · IC</span>
+      <span class="lince-cartao-nome">Conversores CC-CC</span>
+      <span class="lince-cartao-desc">Conversor buck (modelagem, identificação, PI e RST em bancada, inclusive num braço do
+      inversor GaN), controle RST passo a passo e a IC de buck, boost e buck-boost.</span>
+      <span class="lince-cartao-link">Site do projeto →</span>
+    </a>
+    <a class="lince-cartao" href="https://linceufpa.github.io/ProjetosCCS/">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/embarcado.svg" alt="">
+      <span class="lince-rotulo">Controle digital</span>
+      <span class="lince-cartao-nome">Projetos CCS (C2000)</span>
+      <span class="lince-cartao-desc">Projetos do Code Composer Studio para a LAUNCHXL-F28379D: notas sobre a placa e os
+      periféricos, filtro Sallen-Key (PRBS, PI, MPC) e motor-gerador.</span>
+      <span class="lince-cartao-link">Site do projeto →</span>
+    </a>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
   <h2>Bancadas didáticas</h2>
   <div class="lince-cartoes">
     <a class="lince-cartao" href="https://github.com/linceufpa/Projeto-Aeropendulo">
@@ -56,6 +88,38 @@ page-layout: full
       <span class="lince-cartao-nome">Laboratório de Controle</span>
       <span class="lince-cartao-desc">Material das práticas de laboratório de sistemas de controle.</span>
       <span class="lince-cartao-link">Repositório →</span>
+    </a>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Orientações concluídas</h2>
+  <div class="lince-cartoes">
+    <a class="lince-cartao" href="https://linceufpa.github.io/AnaliseDGA/">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/inteligencia.svg" alt="">
+      <span class="lince-rotulo">Mestrado · 2024</span>
+      <span class="lince-cartao-nome">Análise DGA</span>
+      <span class="lince-cartao-desc">Diagnóstico de faltas em transformadores por análise de gases dissolvidos, com redes
+      neurais, KNN e o método de Duval (Otacílio Rodrigues Oliveira Filho).</span>
+      <span class="lince-cartao-link">Site do trabalho →</span>
+    </a>
+    <a class="lince-cartao" href="https://linceufpa.github.io/DiagnosticoMalaria/">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/inteligencia.svg" alt="">
+      <span class="lince-rotulo">Mestrado · 2026</span>
+      <span class="lince-cartao-nome">Detecção de malária</span>
+      <span class="lince-cartao-desc">Classificação de células de malária em esfregaços sanguíneos por redes convolucionais,
+      com avaliação por paciente (Raphael Saraiva de Sousa).</span>
+      <span class="lince-cartao-link">Site do trabalho →</span>
+    </a>
+    <a class="lince-cartao" href="https://linceufpa.github.io/PIDAlgoritmoGenetico/">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/controle.svg" alt="">
+      <span class="lince-rotulo">TCC · 2023</span>
+      <span class="lince-cartao-nome">PID por algoritmo genético</span>
+      <span class="lince-cartao-desc">Sintonia de controladores PID para a bancada motor-gerador com algoritmos genéticos
+      (Diego Antonio Silva de Jesus).</span>
+      <span class="lince-cartao-link">Site do trabalho →</span>
     </a>
   </div>
 </section>

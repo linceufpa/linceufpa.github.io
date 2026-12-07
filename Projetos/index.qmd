@@ -67,6 +67,14 @@ page-layout: full
       periféricos, filtro Sallen-Key (PRBS, PI, MPC) e motor-gerador.</span>
       <span class="lince-cartao-link">Site do projeto →</span>
     </a>
+    <div class="lince-cartao">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/embarcado.svg" alt="">
+      <span class="lince-rotulo">Em concepção · Hardware</span>
+      <span class="lince-cartao-nome">Plataforma LINCE</span>
+      <span class="lince-cartao-desc">Hardware próprio do laboratório: uma LaunchPad LINCE e módulos no formato BoosterPack
+      (gate driver, sensores de tensão e corrente, cargas e filtros) para as bancadas de potência e controle.</span>
+      <span class="lince-cartao-link">Repositório privado</span>
+    </div>
   </div>
 </section>
 ```

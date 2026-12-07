@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - "Publicacoes/**/*.pdf"
 
 website:
   title: "LINCE"
@@ -19,6 +21,8 @@ website:
         href: Pesquisadores/index.qmd
       - text: "Projetos"
         href: Projetos/index.qmd
+      - text: "Publicações"
+        href: Publicacoes/index.qmd
     right:
       - icon: github
         href: https://github.com/linceufpa

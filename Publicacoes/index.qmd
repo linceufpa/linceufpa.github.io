@@ -1,0 +1,56 @@
+---
+title: "Publicações"
+subtitle: "Dissertações e artigos do LINCE, organizados por tipo. Cada item traz o PDF e, quando houver, o endereço oficial."
+page-layout: full
+---
+
+<!-- Os PDFs ficam em Publicacoes/<Projeto>/ e são copiados para o site por `resources` em _quarto.yml.
+     Código, dados e trabalhos em andamento ficam nos repositórios (privados) de cada projeto. -->
+
+```{=html}
+<section class="lince-secao">
+  <h2>Dissertações</h2>
+  <div class="lince-cartoes">
+    <div class="lince-cartao">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/controle.svg" alt="">
+      <span class="lince-rotulo">Mestrado · PPCA · 2026 · Nível de jusante</span>
+      <span class="lince-cartao-nome">Modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí por redes neurais artificiais</span>
+      <span class="lince-cartao-desc">Wanderley Pereira dos Santos. Orientação: Raphael Barros Teixeira; coorientação:
+      Cleison Daniel Silva. Defendida em 29/01/2026.</span>
+      <span class="lince-cartao-link">
+        <a href="NivelJusante/Santos2026_Dissertacao_NivelJusante.pdf">PDF →</a> &nbsp;·&nbsp;
+        <a href="https://repositorio.ufpa.br/items/9e24becc-5512-4e8c-8e5a-f0ed069fd456">Repositório UFPA →</a>
+      </span>
+    </div>
+  </div>
+</section>
+```
+
+```{=html}
+<section class="lince-secao">
+  <h2>Artigos em congressos e simpósios</h2>
+  <div class="lince-cartoes">
+    <div class="lince-cartao">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/inteligencia.svg" alt="">
+      <span class="lince-rotulo">Simpósio · 2026 · Nível de jusante</span>
+      <span class="lince-cartao-nome">Previsão multipasso do nível de jusante da UHE Tucuruí por redes neurais LSTM, GRU e TCN</span>
+      <span class="lince-cartao-desc">Santos, W. P. dos; Teixeira, R. B.; Silva, C. D. <em>V Simpósio Internacional do
+      NDAE</em>, Tucuruí-PA, nov/2026 (aceito e apresentado).</span>
+      <span class="lince-cartao-link">
+        <a href="NivelJusante/Santos2026_NDAE_PrevisaoMultipasso.pdf">PDF →</a>
+      </span>
+    </div>
+    <div class="lince-cartao">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/controle.svg" alt="">
+      <span class="lince-rotulo">Congresso · CBA 2024 · Nível de jusante</span>
+      <span class="lince-cartao-nome">Identificação da dinâmica do nível de jusante da UHE Tucuruí por redes neurais LSTM</span>
+      <span class="lince-cartao-desc">Pereira, W.; Silva, D.; Teixeira, R. B.; Silva, C. <em>XXV Congresso Brasileiro
+      de Automática (CBA 2024)</em>, 15–18 out. 2024.</span>
+      <span class="lince-cartao-link">
+        <a href="NivelJusante/Pereira2024_CBA_NivelJusanteLSTM.pdf">PDF →</a> &nbsp;·&nbsp;
+        <a href="https://doi.org/10.20906/cba2024/4328">DOI →</a>
+      </span>
+    </div>
+  </div>
+</section>
+```

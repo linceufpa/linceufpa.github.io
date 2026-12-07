@@ -101,6 +101,7 @@ page-layout: full
         <span class="lince-pessoa-desc">Modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí por redes neurais artificiais.</span>
         <span class="lince-pessoa-links">
           <a href="https://repositorio.ufpa.br/items/9e24becc-5512-4e8c-8e5a-f0ed069fd456">Dissertação →</a>
+          <a href="../Publicacoes/">Publicações →</a>
         </span>
       </div>
     </div>

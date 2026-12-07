@@ -23,7 +23,7 @@ page-layout: full
       <span class="lince-cartao-nome">Identificação do nível de jusante</span>
       <span class="lince-cartao-desc">Modelagem da dinâmica hidrológica para previsão do nível de jusante da UHE Tucuruí:
       previsão probabilística condicionada ao despacho, previsão diária com usinas a montante e chuva, e controle
-      preditivo estocástico do vertedouro. Parte da dissertação de Wanderley Pereira dos Santos (2026).</span>
+      preditivo estocástico do vertedouro. Novos resultados a partir da dissertação de Wanderley Pereira dos Santos (2026).</span>
       <span class="lince-cartao-link">Repositório privado</span>
     </div>
     <div class="lince-cartao">
@@ -105,6 +105,14 @@ page-layout: full
 <section class="lince-secao">
   <h2>Orientações concluídas</h2>
   <div class="lince-cartoes">
+    <a class="lince-cartao" href="../Publicacoes/">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/controle.svg" alt="">
+      <span class="lince-rotulo">Mestrado · 2026</span>
+      <span class="lince-cartao-nome">Nível de jusante da UHE Tucuruí</span>
+      <span class="lince-cartao-desc">Previsão do nível de jusante da UHE Tucuruí por redes neurais LSTM, GRU e TCN
+      (Wanderley Pereira dos Santos): dissertação, artigo no CBA 2024 e no Simpósio do NDAE 2026.</span>
+      <span class="lince-cartao-link">Publicações →</span>
+    </a>
     <a class="lince-cartao" href="https://linceufpa.github.io/AnaliseDGA/">
       <img class="lince-icone lince-icone-p" src="../imagens/icones/inteligencia.svg" alt="">
       <span class="lince-rotulo">Mestrado · 2024</span>

@@ -14,13 +14,14 @@ page-layout: full
     <a class="lince-cartao lince-destaque" href="http://dgp.cnpq.br/dgp/espelhogrupo/773244">
       <span class="lince-rotulo">CNPq · DGP · Desde 2018</span>
       <span class="lince-cartao-nome">Laboratório de INteligência, Controle e Eletrônica (LINCE - UFPA)</span>
-      <span class="lince-cartao-desc">Área predominante: Engenharias; Engenharia Elétrica.<br>
+      <span class="lince-cartao-desc">Áreas de atuação: <strong>Engenharia Elétrica</strong> e <strong>Computação Aplicada</strong>
+      (área predominante no CNPq: Engenharias; Engenharia Elétrica).<br>
       Instituição: Universidade Federal do Pará (UFPA), Campus Universitário de Tucuruí.<br>
       Líderes: Cleison Daniel Silva e Raphael Barros Teixeira.</span>
       <span class="lince-cartao-link">Espelho do grupo no CNPq →</span>
     </a>
     <a class="lince-cartao" href="https://www.ppca.propesp.ufpa.br/index.php/br/">
-      <span class="lince-rotulo">Pós-graduação</span>
+      <span class="lince-rotulo">Pós-graduação · Computação Aplicada</span>
       <span class="lince-cartao-nome">PPCA · Computação Aplicada</span>
       <span class="lince-cartao-desc">O grupo reúne docentes e discentes do Programa de Pós-Graduação em Computação Aplicada
       (Núcleo de Desenvolvimento Amazônico em Engenharia, NDAE) e das Faculdades de Engenharia Elétrica e de

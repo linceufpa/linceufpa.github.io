@@ -43,6 +43,15 @@ page-layout: full
 <section class="lince-secao">
   <h2>Bancadas de eletrônica de potência</h2>
   <div class="lince-cartoes">
+    <a class="lince-cartao" href="MicroRede/bancada.html">
+      <img class="lince-icone lince-icone-p" src="../imagens/icones/microrrede.svg" alt="">
+      <span class="lince-rotulo">Em concepção · MicroRede</span>
+      <span class="lince-cartao-nome">Bancada experimental de microrrede</span>
+      <span class="lince-cartao-desc">Etapa 1: um inversor de 4 braços com variac, retificador, conversor CC/CC boost e
+      inversor trifásico com carga RL e controle de corrente; estrutura física, comissionamento e evolução até a
+      microrrede do laboratório.</span>
+      <span class="lince-cartao-link">Apresentação →</span>
+    </a>
     <a class="lince-cartao" href="https://linceufpa.github.io/InversorTrifasico/">
       <img class="lince-icone lince-icone-p" src="../imagens/icones/eletronica.svg" alt="">
       <span class="lince-rotulo">Em andamento · IC</span>

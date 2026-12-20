@@ -1,0 +1,218 @@
+---
+title: "Bancada Experimental de Microrrede"
+subtitle: "Etapa 1: retificador, conversor CC/CC e inversor trifásico com controle de corrente"
+author: "Prof. Dr. Raphael Teixeira"
+institute: "LINCE · Universidade Federal do Pará · Campus Universitário de Tucuruí"
+format: nova-revealjs
+auto-stretch: false   # respeita o width das figuras
+resources:
+  - anims/*.js
+---
+
+## A etapa 1
+
+<!-- Versão pública da apresentação da bancada experimental (repositório privado linceufpa/MicroRede,
+     Bancada/Apresentacao/BancadaExperimental.qmd), completa. Atualize a partir de lá. -->
+
+<style>
+.reveal .valores table { font-size: 0.86em; width: 94%; margin: 0.5em auto 0; }
+.reveal .valores table td, .reveal .valores table th { padding: 0.32em 0.6em; }
+.reveal .valores table td:first-child { font-weight: 600; color: #1B365D; }
+.reveal .evol { display: grid; grid-template-columns: repeat(4, 24.25%); column-gap: 1%; align-items: start; margin-top: 0.3em; }
+.reveal .evol p { margin: 0; }
+.reveal .evol img { width: 100%; max-height: 330px; object-fit: contain; margin: 0; }
+.reveal .nova-svg[data-bancada="estrutura3d"] svg { cursor: grab; touch-action: none; }
+</style>
+
+::: {.panels}
+::: {.panel}
+**Um equipamento**
+
+![](imgs/bancada/catalogo-familia-foto.jpg){height="250px"}
+
+[inversor de 4 braços, comando aberto]{.small}
+
+[foto ilustrativa (catálogo)]{.muted .smaller}
+:::
+::: {.panel}
+**Dois conversores**
+
+![](imgs/bancada/conversores.svg){height="330px"}
+:::
+::: {.panel}
+**Uma meta**
+
+![](imgs/bancada/meta.svg){height="260px"}
+
+[controle de corrente no *boost* e nas fases]{.small}
+:::
+:::
+
+## A bancada
+
+::: {style="text-align:center; margin-top:0.4em"}
+![](imgs/bancada/unifilar-slide.svg){height="700px"}
+:::
+
+## Quatro braços, um equipamento
+
+::: {.nova-svg data-bancada="bracos"}
+:::
+
+## O equipamento real
+
+:::: {.columns}
+::: {.column width="52%"}
+![](imgs/bancada/catalogo-familia-foto.jpg){width="100%"}
+
+[Mesma família (modelo monofásico), imagem ilustrativa do catálogo do fabricante.]{.small}
+:::
+::: {.column width="48%"}
+![](imgs/bancada/catalogo-spciq-dimensoes.png){width="100%"}
+
+[Modelo de 4 braços: 390 × 206 × 130 mm, 5 kg. Cabe na placa de montagem da estrutura.]{.small}
+:::
+::::
+
+## Esquema elétrico do fabricante
+
+![](imgs/bancada/catalogo-spciq-diagrama.png){width="78%"}
+
+[Quatro braços com *driver* próprio, *snubber* regenerativo comum; GND = ponto central do barramento. Fonte: catálogo do fabricante.]{.small}
+
+## Alimentação: rede, quadro e variac
+
+::: {.nova-svg data-bancada="alimentacao"}
+:::
+
+## Retificador, *boost* e barramento
+
+::: {.nova-svg data-bancada="retificador"}
+:::
+
+## Inversor, filtro e carga RL
+
+::: {.nova-svg data-bancada="inversor"}
+:::
+
+## Como se liga a bancada
+
+::: {.nova-svg data-bancada="sequencia"}
+:::
+
+## Valores nominais {.valores}
+
+| Grandeza | Valor |
+|:--|:--|
+| Potência na carga | até 2,5 kW (ensaios usuais de 0,5 a 2 kW) |
+| Alimentação | variac trifásico, 0–220 V de linha |
+| Retificador | ponte a diodos, ≈ 297 V médios |
+| *Boost* (braço 1) | 297 → 400 V, $D$ ≈ 0,26, $I_L$ ≈ 8,4 A, $L_b$ ≈ 1,5 mH |
+| Barramento CC | até 400 V; 340 µF internos + filme externo |
+| Inversor | três fios, ≈ 6,6 A por fase a 2,5 kW; $L_f$ ≈ 1,3 mH |
+| Carga RL | estrela, $R$ ≈ 20 Ω por fase em degraus, $L$ ≈ 20 mH |
+| Comutação | 20 kHz |
+
+: {tbl-colwidths="[28,72]"}
+
+## Malhas do *boost*
+
+::: {.nova-svg data-bancada="malhaBoost"}
+:::
+
+## Malha de corrente do inversor: PI e preditivo
+
+::: {.nova-svg data-bancada="malhaInversor"}
+:::
+
+## Estrutura física: perspectiva
+
+::: {.nova-svg data-bancada="estrutura3d"}
+:::
+
+## Estrutura física: vistas
+
+::: {.nova-svg data-bancada="estruturaVistas"}
+:::
+
+## Comissionamento incremental
+
+::: {.nova-svg data-bancada="comissionamento"}
+:::
+
+## Da etapa 1 à microrrede
+
+![](imgs/bancada/evolucao.svg){width="100%"}
+
+::: {.evol}
+![](imgs/bancada/unifilar-slide.svg)
+
+![](imgs/bancada/etapa2.svg)
+
+![](imgs/bancada/etapa3.svg)
+
+![](imgs/bancada/etapa4.svg)
+:::
+
+[diagramas de cada etapa em detalhe nos slides seguintes]{.muted .smaller}
+
+## Esboço da etapa 2: conexão à rede
+
+![](imgs/bancada/etapa2.svg){width="92%"}
+
+## Esboço da etapa 3: bateria e FV
+
+![](imgs/bancada/etapa3.svg){width="100%"}
+
+## Esboço da etapa 4: microrrede do laboratório
+
+![](imgs/bancada/etapa4.svg){width="82%"}
+
+## Orçamento da etapa 1
+
+::: {.columns}
+::: {.column width="55%"}
+- inversor de 4 braços (1 un.): **R\$&nbsp;18,4&nbsp;mil**
+- retificador, indutores, quadro: ≈&nbsp;R\$&nbsp;8,0&nbsp;mil
+- cargas, placa e sensores: ≈&nbsp;R\$&nbsp;7,5&nbsp;mil
+- estrutura física e cabos: ≈&nbsp;R\$&nbsp;5,5&nbsp;mil
+- reserva técnica: ≈ 5 %
+:::
+::: {.column width="45%"}
+**Total ≈&nbsp;R\$&nbsp;41,4&nbsp;mil**
+
+sem a instrumentação, que fica à parte (parte dela o laboratório já tem), e sem o computador, que o laboratório já tem
+:::
+:::
+
+::: {.muted .smaller}
+Cotações de nov./2026 (vencidas) como referência; demais itens a cotar.
+:::
+
+## Cotação: inversor de 4 braços
+
+![](imgs/bancada/cotacao-inversor.png){height="590px"}
+
+::: {.muted .smaller}
+Orçamento nº 290 (06/11/2026), para duas unidades; a etapa 1 compra uma.
+:::
+
+## Instrumentação (à parte, fora do total)
+
+![](imgs/bancada/cotacao-instrumentacao.jpg){width="100%"}
+
+::: {.muted .smaller}
+Levantamento em lojas virtuais (24/11/2026). Indispensáveis: o variac trifásico e as pontas diferenciais (de preferência duas).
+:::
+
+## Cotação de referência: emulador de rede (etapa 4)
+
+![](imgs/bancada/cotacao-emulador-1.png){height="680px"}
+
+## Emulador de rede: opcionais
+
+![](imgs/bancada/cotacao-emulador-2.png){height="700px"}
+
+<script src="anims/bancada.js"></script>
+
+{{< include _encerramento.qmd >}}

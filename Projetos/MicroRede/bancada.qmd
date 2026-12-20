@@ -12,7 +12,7 @@ resources:
 ## A etapa 1
 
 <!-- Versão pública da apresentação da bancada experimental (repositório privado linceufpa/MicroRede,
-     Bancada/Apresentacao/BancadaExperimental.qmd), completa. Atualize a partir de lá. -->
+     Bancada/Apresentacao/BancadaExperimental.qmd), gerada por publicar-lince.py. Não editar aqui. -->
 
 <style>
 .reveal .valores table { font-size: 0.86em; width: 94%; margin: 0.5em auto 0; }
@@ -70,7 +70,7 @@ resources:
 ::: {.column width="48%"}
 ![](imgs/bancada/catalogo-spciq-dimensoes.png){width="100%"}
 
-[Modelo de 4 braços: 390 × 206 × 130 mm, 5 kg. Cabe na placa de montagem da estrutura.]{.small}
+[Modelo de 4 braços: 390 × 206 × 130 mm no catálogo; 197 × 142 × 412 mm e 5,5 kg na cotação (a confirmar). Nos dois casos, cabe na placa de montagem.]{.small}
 :::
 ::::
 
@@ -109,7 +109,7 @@ resources:
 | Retificador | ponte a diodos, ≈ 297 V médios |
 | *Boost* (braço 1) | 297 → 400 V, $D$ ≈ 0,26, $I_L$ ≈ 8,4 A, $L_b$ ≈ 1,5 mH |
 | Barramento CC | até 400 V; 340 µF internos + filme externo |
-| Inversor | três fios, ≈ 6,6 A por fase a 2,5 kW; $L_f$ ≈ 1,3 mH |
+| Inversor | três fios, ≈ 6,5 A por fase a 2,5 kW (≈ 240 V de linha); $L_f$ ≈ 1,3 mH |
 | Carga RL | estrela, $R$ ≈ 20 Ω por fase em degraus, $L$ ≈ 20 mH |
 | Comutação | 20 kHz |
 

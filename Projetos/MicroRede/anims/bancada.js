@@ -121,7 +121,7 @@
     bx(129.6, 131.4, 90, 188, 68, 78.2, "madeira"),
     // potência
     bx(6, 42, 112, 164, 62, 77.7, "pot", { n: 1 }),
-    bx(50, 70.6, 120, 159, 64.7, 77.7, "inv", { n: 2 }),
+    bx(50, 70.6, 120, 161.2, 63.5, 77.7, "inv", { n: 2 }),
     bx(80, 96, 146, 160, 69.7, 77.7, "pot", { n: 3 }),
     bx(80, 96, 124, 138, 70, 77.7, "pot", { n: 4 }),
     bx(80, 93, 104, 116, 66, 77.7, "pot", { n: 5 }),
@@ -148,7 +148,7 @@
     bx(200, 266, 90, 92, 10, 70, "metal", { car: true }),
   ];
   const ITENS = [
-    ["Potência (painel, sobre chapa aterrada)", "pot", [[1, "Quadro Q1: disjuntor, DR, DPS, K0/K2/K3, fonte aux."], [2, "Inversor de 4 braços (20,6 × 39 × 13 cm), vertical"],
+    ["Potência (painel, sobre chapa aterrada)", "pot", [[1, "Quadro Q1: disjuntor, DR, DPS, K0/K2/K3, fonte aux."], [2, "Inversor de 4 braços (≈ 21 × 41 × 14 cm), vertical"],
       [3, "Retificador a diodos + C_1"], [4, "Capacitor de filme + descarga"], [5, "Indutor do boost L_b"], [6, "Indutores de filtro L_f (3 fases)"], [7, "Sensores isolados de tensão e corrente"]]],
     ["Sinal (à direita da divisória)", "sin", [[8, "Placa de controle e condicionamento"], [9, "Interface de PWM e de erros"], [10, "Réguas de bornes de sinal"]]],
     ["Tampo e embaixo", "banc", [[11, "Osciloscópio"], [12, "Computador (já existe)"], [13, "Botão de emergência"], [14, "Variac trifásico (≈ 25 kg)"], [15, "Reserva: transformador da etapa 2"]]],
@@ -696,7 +696,7 @@
       txt(G0, "2 × 680 µF", xr + 18, yU - 4, { anchor: "start", size: 14, color: C.grey });
       txt(G0, "/ 400 V", xr + 18, yU + 14, { anchor: "start", size: 14, color: C.grey });
       // ficha técnica
-      const ficha = ["braços 1 a 4 (A a D no catálogo)", "até 600 V no barramento", "12 A por braço (127 V)", "38 kHz a 12 A · 50 kHz a 6,8 A",
+      const ficha = ["braços 1 a 4 (A a D no catálogo)", "até 600 V no barramento", "12 A por braço (127 V)", "12 A a 30 kHz · 8 A a 50 kHz (cotação)",
         "driver com proteção de curto", "ventilação forçada"];
       txt(G0, "O equipamento", 40, 140, { anchor: "start", family: SERIF, size: 24, color: C.navy, weight: 600 });
       ficha.forEach((f, i) => txt(G0, "· " + f, 40, 178 + i * 28, { anchor: "start", size: 16 }));
@@ -772,7 +772,7 @@
         return (on) => { canal.setAttribute("stroke", on ? ON : C.ink); canal.setAttribute("stroke-width", on ? 6 : 3.4); };
       }
       const R = 20, LT = 0.0213, W0 = 2 * Math.PI * 60, ZM = Math.hypot(R, W0 * LT), FIZ = Math.atan2(W0 * LT, R);
-      const TAU = 0.25, TL = 16, I1 = 5, I2 = 9.3;          // degrau de 5 A para 9,3 A de pico (6,6 A eficazes)
+      const TAU = 0.25, TL = 16, I1 = 5, I2 = 9.1;          // degrau de 5 A para 9,1 A de pico (6,5 A eficazes, 2,5 kW em 20 Ω)
       const iRef = (t) => (t < 8 ? I1 : ((t % TL) < 8 ? I1 : I2));
       const iD = (t) => {
         if (t < 8) return I1;
@@ -881,24 +881,24 @@
       const pPort = pth(G0, "", { color: C.grey, w: 1.2, op: 0.7 }), pRef = pth(G0, "", { color: C.a, w: 2.8 }), pPul = pth(G0, "", { color: ON, w: 2 });
       // P2: correntes
       const P2 = { x: 620, w: 400, yc: 612, k: 9 };
-      painel(G1, 590, "Correntes de fase", "seguem a referência (tracejado); degrau de 5 A para 9,3 A de pico");
+      painel(G1, 590, "Correntes de fase", "seguem a referência (tracejado); degrau de 5 A para 9,1 A de pico");
       line(G1, P2.x, P2.yc, P2.x + P2.w, P2.yc, { color: C.grey, w: 1.3 });
       for (const v of [10, -10]) { line(G1, P2.x, P2.yc - v * P2.k, P2.x + P2.w, P2.yc - v * P2.k, { color: C.rule, w: 1.1, dash: "4 5" });
         txt(G1, (v > 0 ? "+" : "−") + "10 A", P2.x - 8, P2.yc - v * P2.k + 5, { anchor: "end", size: 13, color: C.grey }); }
       txt(G1, "últimos 2 ciclos (33 ms) →", P2.x + P2.w, 730, { anchor: "end", size: 13, color: C.grey });
-      txt(G1, "ondulação de chaveamento ≈ 0,2 A (a carga tem 20 mH): invisível nesta escala", P2.x, 752, { anchor: "start", size: 12, color: C.grey });
+      txt(G1, "ondulação de chaveamento ≈ 0,1 A (L_f + 20 mH da carga): invisível nesta escala", P2.x, 752, { anchor: "start", size: 12, color: C.grey });
       const pRefA = pth(G1, "", { color: C.a, w: 1.6, dash: "6 5", op: 0.8 });
       const pI = FASES.map((f) => pth(G1, "", { color: f.cor, w: 2.6 }));
       // P3: dq
       const P3 = { x: 1150, w: 400, y0: 700, k: 20 };
       painel(G2, 1120, "Correntes em dq", "constantes em regime: o PI zera o erro; i_q volta a 0");
       line(G2, P3.x, P3.y0, P3.x + P3.w, P3.y0, { color: C.grey, w: 1.3 });
-      for (const v of [5, 9.3]) { line(G2, P3.x, P3.y0 - v * P3.k, P3.x + P3.w, P3.y0 - v * P3.k, { color: C.rule, w: 1.1, dash: "4 5" });
+      for (const v of [5, 9.1]) { line(G2, P3.x, P3.y0 - v * P3.k, P3.x + P3.w, P3.y0 - v * P3.k, { color: C.rule, w: 1.1, dash: "4 5" });
         txt(G2, String(v).replace(".", ",") + " A", P3.x - 8, P3.y0 - v * P3.k + 5, { anchor: "end", size: 13, color: C.grey }); }
       txt(G2, "0", P3.x - 8, P3.y0 + 5, { anchor: "end", size: 13, color: C.grey });
       txt(G2, "últimos 67 ms →", P3.x + P3.w, 730, { anchor: "end", size: 13, color: C.grey });
       const pDr = pth(G2, "", { color: C.ink, w: 1.6, dash: "6 5" }), pD = pth(G2, "", { color: C.a, w: 3 }), pQ = pth(G2, "", { color: C.b, w: 2.6 });
-      txt(G2, "i_d", P3.x + P3.w + 8, P3.y0 - 9.3 * P3.k + 5, { anchor: "start", size: 15, color: C.a, family: SERIF, italic: true });
+      txt(G2, "i_d", P3.x + P3.w + 8, P3.y0 - 9.1 * P3.k + 5, { anchor: "start", size: 15, color: C.a, family: SERIF, italic: true });
       txt(G2, "i_q", P3.x + P3.w + 8, P3.y0 - 4, { anchor: "start", size: 15, color: C.b, family: SERIF, italic: true });
 
       // ---------- laço ----------
@@ -1280,7 +1280,7 @@
       const cena = el("g", {}, svg), rot = el("g", {}, svg);
       const leg = el("g", {}, svg);
       legendaEstrutura(leg, 1185, 92, false);
-      txt(svg, "arraste a figura para girar", 1160, 800, { anchor: "start", size: 13, color: C.grey, italic: true });
+      if (!/[?&]psi=/.test(location.search)) txt(svg, "arraste a figura para girar", 1160, 800, { anchor: "start", size: 13, color: C.grey, italic: true });
       const S = 3.15, O = [585, 425], CEN = [132, 95, 40];
       let psi = -0.45, auto = true, ultimo = 0, xIni = 0, psiIni = 0;
       svg.addEventListener("pointerdown", (ev) => { auto = false; xIni = ev.clientX; psiIni = psi; svg.setPointerCapture(ev.pointerId); ultimo = performance.now(); });
@@ -1320,9 +1320,9 @@
         txt(svg, s2, (a[0] + b[0]) / 2, a[1] - 26, { size: 14, color: C.grey, weight: 600 }); };
       zf(0, 130, "zona de potência"); zf(130, 180, "zona de sinal");
       // folga de ventilação do inversor
-      for (const [y0, y1] of [[110, 120], [159, 169]]) { const a = F.P([50, y1, 60]), b = F.P([70.6, y0, 60]);
+      for (const [y0, y1] of [[110, 120], [161.2, 171.2]]) { const a = F.P([50, y1, 60]), b = F.P([70.6, y0, 60]);
         el("rect", { x: a[0], y: a[1], width: b[0] - a[0], height: b[1] - a[1], fill: "rgba(210,122,34,0.12)", stroke: C.amber, "stroke-width": 1, "stroke-dasharray": "3 3" }, svg); }
-      { const a = F.P([60.3, 172, 60]); txt(svg, "folga ≥ 10 cm", a[0], a[1] - 4, { size: 11, color: "#8a4a0f", halo: true }); }
+      { const a = F.P([60.3, 173, 60]); txt(svg, "folga ≥ 10 cm", a[0], a[1] - 4, { size: 11, color: "#8a4a0f", halo: true }); }
       // cotas
       cota(svg, F.P([0, 0, 0]), F.P([180, 0, 0]), [0, 34], "1,80 m");
       cota(svg, F.P([0, 0, 0]), F.P([0, 90, 0]), [-40, 0], "0,90 m");
